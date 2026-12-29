@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>ATM INTERFACE</h1>
+
+        <h2>Welcome, Abhay!</h2>
+
+        <div class="balance-box">
+            <p>Available Balance</p>
+            <h2 id="balance">Loading...</h2>
+        </div>
+
+        <div class="menu">
+
+            <button onclick="showHistory()">
+                Transaction History
+            </button>
+
+            <button onclick="withdrawMoney()">
+                Withdraw
+            </button>
+
+            <button onclick="depositMoney()">
+                Deposit
+            </button>
+
+            <button onclick="transferMoney()">
+                Transfer
+            </button>
+
+            <button class="quit" onclick="quitATM()">
+                Quit
+            </button>
+
+        </div>
+
+        <div class="result-box">
+            <h3>Transaction Details</h3>
+            <p id="message">Select an option to continue.</p>
+            <ul id="history"></ul>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
